@@ -5,3 +5,22 @@ ASTEROID_MIN_RADIUS = 20
 ASTEROID_KINDS = 3
 ASTEROID_SPAWN_RATE = 0.8  # seconds
 ASTEROID_MAX_RADIUS = ASTEROID_MIN_RADIUS * ASTEROID_KINDS
+
+PLAYER_RADIUS = 20
+PLAYER_TURN_SPEED = 300
+PLAYER_SPEED = 200
+
+# ===== 任务 3：子弹相关常量 =====
+# 【逻辑】这些常量定义子弹的物理属性
+
+# SHOT_RADIUS：子弹的半径（像素）
+# 【说明】5 个像素是一个很小的圆，适合作为子弹
+SHOT_RADIUS = 5
+
+# PLAYER_SHOOT_SPEED：子弹的速度（像素/秒）
+# 【说明】500 像素/秒意味着子弹每秒移动 500 像素
+#        这个值控制子弹的快慢程度
+PLAYER_SHOOT_SPEED = 500
+
+PLAYER_SHOOT_COOLDOWN = 0.3
+
